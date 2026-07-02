@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Nangu ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+    <div id="hearts"></div>
+
+    <audio id="bgMusic" loop>
+        <source src="music/music.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Page 1 -->
+    <section class="page active">
+
+        <div class="glass">
+
+            <h1 class="title">
+                Hi Nangu ❤️
+            </h1>
+
+            <p class="subtitle">
+                I made something only for you...
+            </p>
+
+            <p class="subtitle2">
+                Please read till the end 🥺
+            </p>
+
+            <button onclick="nextPage()">
+                Open My Heart ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Page 2 -->
+    <section class="page">
+
+        <div class="glass">
+
+            <img src="images/cat1.png" class="cat">
+
+            <h2>I'm Sorry ❤️</h2>
+
+            <p>
+
+                No excuses.
+
+                <br><br>
+
+                I know I hurt you.
+
+                And I know saying "sorry"
+
+                cannot erase the pain.
+
+                <br><br>
+
+                But I truly mean it from my heart.
+
+            </p>
+
+            <button onclick="nextPage()">
+                Keep Reading ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Page 3 -->
+    <section class="page">
+
+        <div class="glass">
+
+            <img src="images/cat2.png" class="cat">
+
+            <h2>You Mean Everything ❤️</h2>
+
+            <p>
+
+                You're my happiness.
+
+                You're my peace.
+
+                You're my favorite person.
+
+                <br><br>
+
+                The only thing I never want
+
+                is to lose you.
+
+            </p>
+
+            <button onclick="nextPage()">
+                Continue ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Page 4 (NEW SIT-UPS PAGE) -->
+    <section class="page">
+    
+        <div class="glass">
+    
+            <h2>💪 Sit-ups For Sorry ❤️</h2>
+    
+            <video id="situpVideo" class="cat" preload="auto" playsinline>
+    
+                <source src="videos/sad.mp4" type="video/mp4">
+    
+            </video>
+    
+            <h3 id="situpCount">
+                💪 Sit-ups Completed : 0
+            </h3>
+    
+            <p>
+    
+                Every sit-up is another apology.
+    
+                <br><br>
+    
+                Every drop of sweat
+    
+                is another promise
+    
+                to become better.
+    
+                <br><br>
+    
+                I'll keep going
+    
+                until my beautiful
+    
+                Nangu smiles again.
+    
+                ❤️🥺
+    
+            </p>
+    
+            <button id="situpBtn" onclick="doSitup()">
+    
+                💪 One More Sit-up
+    
+            </button>
+    
+            <br><br>
+    
+            <button onclick="nextPage()">
+    
+                Keep Reading ❤️
+    
+            </button>
+    
+        </div>
+    
+    </section>
+
+    <!-- Page 5 -->
+    <section class="page">
+
+        <div class="glass">
+
+            <h2>My Letter 💌</h2>
+
+            <p>
+
+                Dear Nangu,
+
+                <br><br>
+
+                I know I made mistakes.
+
+                <br><br>
+
+                But I promise
+
+                I'll become better.
+
+                Not because I have to...
+
+                Because I want to.
+
+                For us.
+
+                ❤️
+
+            </p>
+
+            <button onclick="nextPage()">
+
+                Next ❤️
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Page 6 -->
+    <section class="page">
+
+        <div class="glass">
+
+            <h2>
+
+                <h2>❤️ Nangu & Me Since 29 September 2018 ❤️</h2> 
+
+            </h2>
+
+            <div id="timer">
+
+                000 Days
+
+            </div>
+
+            <p>
+
+                Every second with you
+
+                is my favorite.
+
+            </p>
+
+            <button onclick="nextPage()">
+
+                One Last Thing ❤️
+
+            </button>
+
+        </div>
+
+    </section>
+
+<!-- Page 7 -->
+<section class="page">
+
+    <div class="glass">
+
+        <img src="images/cat3.png" class="cat">
+
+        <h2>
+            Will You Forgive Me? 🥺❤️
+        </h2>
+
+        <div class="buttons" id="forgiveBox">
+
+            <button id="yesBtn" onclick="forgive()">
+                ❤️Yes
+            </button>
+
+            <button id="noBtn">
+                ❌ No
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Page 8 -->
+    <section class="page">
+
+        <div class="glass">
+
+            <h1>
+
+                Thank You ❤️
+
+            </h1>
+
+            <p>
+
+                Whether today,
+
+                tomorrow,
+
+                or someday...
+
+                I'll keep choosing you.
+
+                I'll keep loving you.
+
+                Forever.
+
+                ❤️
+
+            </p>
+
+            <h2>
+
+                I Love You Nangu ❤️
+
+            </h2>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
